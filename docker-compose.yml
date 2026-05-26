@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  api:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      DB_HOST: mongodb://db:27017/beathub
+    depends_on:
+      - db
+
+  db:
+    image: mongo:6
+    volumes:
+      - db-data:/data/db
+
+volumes:
+  db-data:
