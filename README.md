@@ -95,3 +95,15 @@ This will create sample documents including:
 ## Author
 
 Sanvisri
+
+
+## live demo link 
+https://beathub-backend-1-z7p1.onrender.com
+
+- JWT Authentication
+- Role Based Access Control (RBAC)
+- Pagination
+- Rate Limiting
+- Docker Containerization
+- MongoDB Atlas
+- Cloud Deployment (Render)

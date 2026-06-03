@@ -33,6 +33,9 @@ app.use("/api/auth", authRoutes);
 app.use("/api/analytics", analyticsRoutes);
 app.use("/api", songRoutes);
 
+app.get("/", (req, res) => {
+  res.send("BeatHub Backend is Live 🚀");
+});
 // ==========================
 // DATABASE CONNECTION
 // ==========================
