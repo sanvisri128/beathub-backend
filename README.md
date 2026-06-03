@@ -94,7 +94,9 @@ This will create sample documents including:
 
 ## Author
 
-Sanvisri
+Sanvisripuli
+kalvium squad 128
+Btech cse wip
 
 
 ## live demo link 
@@ -107,3 +109,4 @@ https://beathub-backend-1-z7p1.onrender.com
 - Docker Containerization
 - MongoDB Atlas
 - Cloud Deployment (Render)
+Deployment verified on Render.
